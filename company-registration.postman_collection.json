@@ -1,0 +1,113 @@
+{
+  "info": {
+    "_postman_id": "d0940796-27e4-4328-b3ea-d90f202fc318",
+    "name": "company-registration",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "3730499"
+  },
+  "item": [
+    {
+      "name": "Submit a new registration",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "X-API-Key",
+            "value": "dev-api-key-change-me",
+            "type": "text"
+          },
+          {
+            "key": "",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"clientRequestId\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\",\r\n  \"registrationNumber\": \"REG-001\",\r\n  \"name\": \"Acme Corp\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:8443/api/companies",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "8443",
+          "path": [
+            "api",
+            "companies"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Reload Clients Cache",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-Admin-Key",
+            "value": "local-admin-key-change-me",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://localhost:8443/api/admin/cache/clients/reload",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "8443",
+          "path": [
+            "api",
+            "admin",
+            "cache",
+            "clients",
+            "reload"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Request Status",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "dev-api-key-change-me",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://localhost:8443/api/companies/requests/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "8443",
+          "path": [
+            "api",
+            "companies",
+            "requests",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
